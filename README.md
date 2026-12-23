@@ -8,7 +8,7 @@ iOS 15 or later and Xcode with Swift 5.9 or later. Scanning requires camera acce
 
 ## Installation
 
-In Xcode, choose File > Add Package Dependencies and add this repository, then select the CardScan library product. For a local checkout, use Add Local and select this folder.
+In Xcode, choose File > Add Package Dependencies and add this repository, then select the CardScan library product. For a local checkout, use Add Local and select this folder. Until version tags are published, choose the Branch dependency rule and enter `main`.
 
 ## Use
 
